@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Casa del Futbolista</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ─────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">⚽</span>
+        <span class="logo-text">La Casa del Futbolista</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#jugadores">Jugadores</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Cambiar modo oscuro">
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">☾</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Formando campeones desde adentro</p>
+      <h1 class="hero-title">La Casa<br />del Futbolista</h1>
+      <p class="hero-sub">Un hogar que transforma vidas a través del fútbol, la disciplina y el amor fraterno.</p>
+      <a href="#jugadores" class="btn-primary">Conoce a nuestros jugadores</a>
+    </div>
+    <div class="hero-ball" aria-hidden="true"></div>
+    <div class="hero-lines" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- ── SOBRE NOSOTROS ────────────────────────────────────── -->
+  <section class="section nosotros" id="nosotros">
+    <div class="container">
+      <span class="section-tag">Quiénes somos</span>
+      <h2 class="section-title">Más que un equipo,<br />somos familia</h2>
+
+      <div class="nosotros-grid">
+        <div class="nosotros-card" data-reveal>
+          <div class="card-icon">🏡</div>
+          <h3>Un hogar de verdad</h3>
+          <p>Desde 2010 brindamos techo, alimentación y afecto a jóvenes futbolistas que encontraron en este deporte su pasión y su camino.</p>
+        </div>
+        <div class="nosotros-card" data-reveal>
+          <div class="card-icon">📚</div>
+          <h3>Formación integral</h3>
+          <p>El fútbol va de la mano con la educación. Todos nuestros jugadores asisten a la escuela y reciben apoyo académico diario.</p>
+        </div>
+        <div class="nosotros-card" data-reveal>
+          <div class="card-icon">🥇</div>
+          <h3>Valores en cancha y fuera</h3>
+          <p>Disciplina, respeto y trabajo en equipo: los mismos valores que rigen un partido son los que guían nuestra vida en comunidad.</p>
+        </div>
+      </div>
+
+      <div class="nosotros-stats" data-reveal>
+        <div class="stat"><span class="stat-num" data-target="47">0</span><span class="stat-label">Jugadores acogidos</span></div>
+        <div class="stat"><span class="stat-num" data-target="14">0</span><span class="stat-label">Años de historia</span></div>
+        <div class="stat"><span class="stat-num" data-target="9">0</span><span class="stat-label">Torneos ganados</span></div>
+        <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Jugadores profesionales</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── JUGADORES ─────────────────────────────────────────── -->
+  <section class="section jugadores" id="jugadores">
+    <div class="container">
+      <span class="section-tag">Nuestro plantel</span>
+      <h2 class="section-title">Los que hacen<br />vibrar la cancha</h2>
+
+      <div class="gallery" id="gallery">
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 1"
+          data-edad="12"
+          data-posicion="Delantero centro"
+          data-numero="9"
+          data-pie="Zurdo"
+          data-goles="23"
+          data-asistencias="7"
+          data-partidos="28"
+          data-bio="Información del jugador"
+          data-img="media/imagen1.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen1.jpg" alt="Jugador 1" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 1</span>
+            <span class="player-pos">Delantero · #9</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 2"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen2.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen2.jpg" alt="Jugador 2" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 2</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 3"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen3.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen3.jpg" alt="Jugador 3" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 3</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 4"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen4.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen4.jpg" alt="Jugador 4" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 4</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 5"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen5.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen5.jpg" alt="Jugador 5" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 5</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 6"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen6.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen6.jpg" alt="Jugador 6" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 6</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 7"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen7.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen7.jpg" alt="Jugador 7" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 7</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 8"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen8.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen8.jpg" alt="Jugador 8" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 8</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+        <div class="player-card" data-reveal
+          data-nombre="Jugador 9"
+          data-edad="Edad"
+          data-posicion="Posición"
+          data-numero="#"
+          data-pie="Pie"
+          data-goles="Goles"
+          data-asistencias="Asistencias"
+          data-partidos="Partidos"
+          data-bio="Información del jugador"
+          data-img="media/imagen9.jpg">
+          <div class="player-img-wrap">
+            <img src="media/imagen9.jpg" alt="Jugador 9" loading="lazy" />
+            <div class="player-overlay"><span>Ver perfil</span></div>
+          </div>
+          <div class="player-foot">
+            <span class="player-name">Jugador 9</span>
+            <span class="player-pos">Posición · #</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MODAL JUGADOR ──────────────────────────────────────── -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="Perfil del jugador">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+      <div class="modal-img-wrap">
+        <img src="" alt="" id="modalImg" />
+      </div>
+      <div class="modal-info">
+        <h2 class="modal-nombre" id="modalNombre"></h2>
+        <span class="modal-posicion-badge" id="modalPosicion"></span>
+
+        <div class="modal-meta">
+          <div class="modal-meta-item">
+            <span class="meta-icon">🎂</span>
+            <span id="modalEdad"></span>
+          </div>
+          <div class="modal-meta-item">
+            <span class="meta-icon">👕</span>
+            <span id="modalNumero"></span>
+          </div>
+          <div class="modal-meta-item">
+            <span class="meta-icon">🥾</span>
+            <span id="modalPie"></span>
+          </div>
+        </div>
+
+        <p class="modal-bio" id="modalBio"></p>
+
+        <div class="modal-divider"></div>
+
+        <div class="modal-stats">
+          <div class="modal-stat-card">
+            <span class="modal-stat-num" id="modalGoles"></span>
+            <span class="modal-stat-label">Goles</span>
+          </div>
+          <div class="modal-stat-card">
+            <span class="modal-stat-num" id="modalAsistencias"></span>
+            <span class="modal-stat-label">Asistencias</span>
+          </div>
+          <div class="modal-stat-card">
+            <span class="modal-stat-num" id="modalPartidos"></span>
+            <span class="modal-stat-label">Partidos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CONTACTO ──────────────────────────────────────────── -->
+  <section class="section contacto" id="contacto">
+    <div class="container">
+      <span class="section-tag">Escríbenos</span>
+      <h2 class="section-title">¿Quieres ser parte<br />de esta familia?</h2>
+      <p class="contacto-sub">Estamos siempre abiertos a nuevas historias, contáctanos.</p>
+
+      <div class="social-btns" data-reveal>
+        <a href="#" class="social-btn whatsapp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <a href="#" class="social-btn facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </a>
+        <a href="#" class="social-btn instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          Instagram
+        </a>
+      </div>
+
+      <div class="correo" data-reveal>
+        <span class="correo-label">Correo electrónico</span>
+        <a href="mailto:contacto@casadelfutbolista.com" class="correo-link">contacto@casadelfutbolista.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-logo">⚽ La Casa del Futbolista</span>
+      <p class="footer-copy">© 2026 · Formando campeones con corazón</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
